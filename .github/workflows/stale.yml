@@ -1,0 +1,44 @@
+name: Stale Issues and PRs
+
+on:
+  schedule:
+    - cron: '0 0 * * *'  # Daily at midnight UTC
+
+jobs:
+  stale:
+    name: Mark stale issues and PRs
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+      pull-requests: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Mark stale issues
+        uses: actions/stale@v9
+        with:
+          repo-token: ${{ secrets.GITHUB_TOKEN }}
+          stale-issue-message: |
+            This issue has been automatically marked as stale because it has not had recent activity.
+            It will be closed if no further activity occurs within 7 days.
+            If this issue is still relevant, please add a comment to keep it open.
+          stale-pr-message: |
+            This PR has been automatically marked as stale because it has not had recent activity.
+            It will be closed if no further activity occurs within 7 days.
+            If this PR is still relevant, please add a comment or push new commits to keep it open.
+          close-issue-message: |
+            This issue was closed because it has been stale for 7 days with no activity.
+            If this issue is still relevant, please reopen it or create a new one.
+          close-pr-message: |
+            This PR was closed because it has been stale for 7 days with no activity.
+            If this PR is still relevant, please reopen it or create a new one.
+          days-before-stale: 30
+          days-before-close: 7
+          stale-issue-label: 'stale'
+          stale-pr-label: 'stale'
+          exempt-issue-labels: 'pinned,security,bug,critical'
+          exempt-pr-labels: 'pinned,security,bug,critical,wip,draft'
+          exempt-milestones: 'v1.0'
+          operations-per-run: 30

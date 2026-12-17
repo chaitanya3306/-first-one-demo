@@ -1,0 +1,54 @@
+name: 📚 Documentation
+description: Report missing, unclear, or incorrect documentation
+title: "[Docs]: "
+labels: ["documentation", "triage"]
+assignees:
+  - chaitanya3306
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve our documentation! 📖
+  - type: input
+    id: location
+    attributes:
+      label: Documentation Location
+      description: Where is the documentation issue? (file path, URL, or section)
+      placeholder: "e.g., README.md, docs/getting-started.md, or https://..."
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type of Issue
+      options:
+        - Missing documentation
+        - Unclear/confusing
+        - Incorrect/outdated
+        - Formatting/typos
+        - Translation needed
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What is the issue with the current documentation?
+      placeholder: "The section about X doesn't explain Y..."
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested Improvement
+      description: How should the documentation be improved?
+      placeholder: "Add an example showing... / Clarify that... / Fix typo in..."
+    validations:
+      required: false
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I have checked if this is already documented elsewhere
+          required: true

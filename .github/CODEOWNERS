@@ -1,0 +1,25 @@
+# CODEOWNERS - Define code owners for automatic review requests
+# See: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Global owners - these people will be requested for review on all PRs
+* @chaitanya3306
+
+# Documentation
+/docs/ @chaitanya3306
+README.md @chaitanya3306
+CHANGELOG.md @chaitanya3306
+
+# Configuration
+/.github/ @chaitanya3306
+/pyproject.toml @chaitanya3306
+/requirements*.txt @chaitanya3306
+/.pre-commit-config.yaml @chaitanya3306
+
+# Source code
+/src/ @chaitanya3306
+
+# Tests
+/tests/ @chaitanya3306
+
+# Security
+SECURITY.md @chaitanya3306

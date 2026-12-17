@@ -1,0 +1,18 @@
+# Dependency Review Configuration
+# See: https://github.com/actions/dependency-review-action#configuration-options
+
+fail-on-severity: high
+allow-ghsas:
+  - GHSA-xxxx-xxxx-xxxx  # Add specific GHSA IDs to allow if needed
+deny-licenses:
+  - GPL-3.0-only
+  - AGPL-3.0-only
+  - SSPL-1.0
+allow-licenses:
+  - MIT
+  - Apache-2.0
+  - BSD-2-Clause
+  - BSD-3-Clause
+  - ISC
+  - Python-2.0
+  - MPL-2.0

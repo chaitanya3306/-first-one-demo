@@ -20,7 +20,7 @@ types-requests>=2.31.0
 
 # Security
 bandit>=1.7.0
-safety>=2.3.0
+safety>=3.8.1
 
 # Documentation (optional)
 # sphinx>=7.0.0

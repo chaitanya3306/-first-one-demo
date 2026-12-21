@@ -19,7 +19,7 @@ mypy>=1.5.0
 types-requests>=2.31.0
 
 # Security
-bandit>=1.7.0
+bandit>=1.9.4
 safety>=2.3.0
 
 # Documentation (optional)
